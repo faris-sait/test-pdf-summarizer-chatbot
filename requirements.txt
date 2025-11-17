@@ -1,0 +1,20 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.30.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# CLI and progress
+tqdm>=4.65.0
+
+# Web interface (Bonus feature)
+gradio>=4.0.0
+
+# Language detection (Bonus feature)
+langdetect>=1.0.9
+
+# PDF support
+PyPDF2>=3.0.0
+
+# Utilities
+numpy>=1.24.0
